@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba3c107810b65be49b7a6b0474e098c2, type: 3}
+  m_Name: FarmCatalogPreset
+  m_EditorClassIdentifier: Assembly-CSharp::FarmCatalogPreset
+  tools:
+  - toolType: 0
+    displayName: Oak Hoe
+    actionHint: Till Grassy Soil
+    icon: {fileID: 21300000, guid: 35bac0979b90e274bb63f0efb09718fb, type: 3}
+    accentColor: {r: 0.55, g: 0.42, b: 0.28, a: 1}
+    staminaCost: 5
+  - toolType: 1
+    displayName: Water Can
+    actionHint: Water Planted Seeds
+    icon: {fileID: 21300000, guid: ca53ecaf95073b1498c37b6df06c4147, type: 3}
+    accentColor: {r: 0.306, g: 0.659, b: 0.871, a: 1}
+    staminaCost: 4
+  - toolType: 2
+    displayName: Turnip Seeds
+    actionHint: Plant Fast Crop (25g)
+    icon: {fileID: 21300000, guid: f5fbd81e0601dc342a56a2ade4d938ab, type: 3}
+    accentColor: {r: 0.65, g: 0.44, b: 0.72, a: 1}
+    staminaCost: 3
+  - toolType: 3
+    displayName: Carrot Seeds
+    actionHint: Plant Golden Crop (40g)
+    icon: {fileID: 21300000, guid: 6f8bc6ac60b4fe54a8f20bcf45878f2e, type: 3}
+    accentColor: {r: 0.92, g: 0.49, b: 0.17, a: 1}
+    staminaCost: 3
+  crops:
+  - cropType: 1
+    cropName: Sweet Turnip
+    icon: {fileID: 21300000, guid: f5fbd81e0601dc342a56a2ade4d938ab, type: 3}
+    sellValue: 25
+    growthSeconds: 5
+    cropTint: {r: 0.95, g: 0.9, b: 0.98, a: 1}
+  - cropType: 2
+    cropName: Golden Carrot
+    icon: {fileID: 21300000, guid: 6f8bc6ac60b4fe54a8f20bcf45878f2e, type: 3}
+    sellValue: 40
+    growthSeconds: 7
+    cropTint: {r: 0.96, g: 0.54, b: 0.18, a: 1}
+  coinIcon: {fileID: 21300000, guid: fe01a8c8e076c604ca459ee00e9330c2, type: 3}
+  staminaIcon: {fileID: 21300000, guid: d9fd970007e244c40abac59bf7a87cf0, type: 3}
+  sunIcon: {fileID: 21300000, guid: 1dd45488637d07a41924fa7f1b64c291, type: 3}
+  choreIcon: {fileID: 21300000, guid: d8e8743eb1e12e442b734a0d182e1533, type: 3}
+  pauseIcon: {fileID: 21300000, guid: 83b0cc5e7a1c5e04ca970582965f8816, type: 3}
+  settingsIcon: {fileID: 21300000, guid: 292e0e514130f5b43b9ba049c65fb805, type: 3}
+  tutorialIcon: {fileID: 21300000, guid: 28f56688e1c296c4da98362e39a0cc80, type: 3}

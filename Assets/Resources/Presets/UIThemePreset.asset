@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776ab5b7cb0882743baa855a0a95019d, type: 3}
+  m_Name: UIThemePreset
+  m_EditorClassIdentifier: Assembly-CSharp::UIThemePreset
+  gameTitle: Sunmeadow Valley
+  gameGenre: Cozy 3D Isometric Farming & Homestead Sim
+  shortDescription: Cultivate sunlit plots, tend seasonal turnips and golden carrots,
+    fulfill daily village chores, and restore a peaceful hillside homestead.
+  targetAudience: Casual & Cozy Game Fans (Ages 10+, fans of Harvest Moon & Stardew
+    Valley)
+  parchmentSurface: {r: 0.98, g: 0.953, b: 0.89, a: 1}
+  sandSurface: {r: 0.937, g: 0.886, b: 0.776, a: 1}
+  meadowSage: {r: 0.31, g: 0.467, b: 0.282, a: 1}
+  warmOak: {r: 0.42, g: 0.298, b: 0.208, a: 1}
+  honeyAmber: {r: 0.91, g: 0.659, b: 0.22, a: 1}
+  terracottaCoral: {r: 0.851, g: 0.42, b: 0.263, a: 1}
+  brookBlue: {r: 0.306, g: 0.659, b: 0.871, a: 1}
+  inkPrimary: {r: 0.184, g: 0.141, b: 0.114, a: 1}
+  inkMuted: {r: 0.42, g: 0.34, b: 0.28, a: 1}
+  inkOnDark: {r: 1, g: 0.992, b: 0.969, a: 1}
+  headingFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  bodyFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  panelParchmentSprite: {fileID: 21300000, guid: 501fef0fc10e02949a3cb3bd3fdcf6e7, type: 3}
+  woodHeaderSprite: {fileID: 21300000, guid: 3b403029bda5902489689bcc8046b2d7, type: 3}
+  buttonRoundedSprite: {fileID: 21300000, guid: f29ed89f26d1cf04bb692fde6097a473, type: 3}
+  slotFrameSprite: {fileID: 21300000, guid: 4dcb31b58c5f89f439f553f9326e0c2f, type: 3}
+  barTrackSprite: {fileID: 21300000, guid: 709d3023e112c6e429f08c144ed83ba6, type: 3}
+  barFillSprite: {fileID: 21300000, guid: d8056e9f4317fbf4e8c58f58d1c0b3b9, type: 3}
+  circleSprite: {fileID: 21300000, guid: fbaaf7f9cf809fb4f9c8ed06f4643937, type: 3}
+  transitionMaskSprite: {fileID: 21300000, guid: 4c2a2caa9d5e52a44a5674d7f65ff6f6, type: 3}
+  sliderHandleSprite: {fileID: 21300000, guid: 3379daf5d32593547824c0bc0753e163, type: 3}
+  checkmarkSprite: {fileID: 21300000, guid: 4a0b21c10d469e44e90e0494da281bd0, type: 3}
